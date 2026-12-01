@@ -1,0 +1,10 @@
+# 学习档案与计划属于本机私有数据
+/learner/
+/学习计划/
+
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
